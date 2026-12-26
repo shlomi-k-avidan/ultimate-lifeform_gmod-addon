@@ -1,0 +1,23 @@
+# ---- Copyrighted third-party assets: never commit ----
+sound/
+materials/
+*.mp3
+*.wav
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.vtf
+*.vmt
+*.mdl
+*.vtx
+*.vvd
+*.phy
+*.gma
+*.bsp.bak
+*.swp
+*.swo
+*.save
+*.bak
+*~
+.DS_Store
